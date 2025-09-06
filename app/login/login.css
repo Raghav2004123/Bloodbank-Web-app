@@ -1,0 +1,173 @@
+/* Reset styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column; /* ✅ stack form & output */
+  justify-content: flex-start;
+  align-items: center;
+  padding: 40px 20px;
+  background: url("https://media.istockphoto.com/id/1320162065/vector/blood-cells-red-erythrocytes.jpg?s=612x612&w=0&k=20&c=rX8kGwiOsHW-V-BOal3Cf6ADKdjx_U5snDdykya0jbs=") no-repeat center center/cover;
+  overflow-y: auto;
+}
+
+/* --- LOGIN Form --- */
+.register-container {
+  background: rgba(255, 255, 255, 0.92);
+  padding: 2rem 3rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  margin-bottom: 40px; /* ✅ separation from output */
+}
+
+.register-container h1 {
+  margin-bottom: 1.5rem;
+  font-size: 3rem;
+  color: #222;
+}
+
+.register-container input {
+  width: 100%;
+  padding: 0.8rem;
+  margin: 0.6rem 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: 0.3s ease;
+}
+
+.register-container input:focus {
+  border-color: #0077ff;
+  outline: none;
+  box-shadow: 0 0 6px rgba(0, 119, 255, 0.3);
+}
+
+.register-container button {
+  width: 100%;
+  padding: 0.9rem;
+  margin-top: 1rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: linear-gradient(135deg, #0077ff, #00b4d8);
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 60px;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.register-container button:hover {
+  background: linear-gradient(135deg, #005ecb, #0090b8);
+  transform: translateY(-2px);
+}
+
+.register-container p {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* --- User Details Card --- */
+.user-details {
+  margin: 0 auto 40px auto;
+  padding: 35px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+  max-width: 800px;  /* ✅ wider than form */
+  width: 100%;
+  transition: transform 0.2s ease-in-out;
+}
+
+.user-details:hover {
+  transform: translateY(-3px);
+}
+
+.user-details h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-weight: 700;
+  border-bottom: 2px solid #e6e6e6;
+  padding-bottom: 10px;
+}
+
+/* Grid layout */
+.details-form {
+  display: grid;
+  grid-template-columns: 2fr 2fr;
+  gap: 18px 25px;
+  align-items: center;
+}
+
+/* Labels */
+.details-form label {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #34495e;
+  text-align: right;
+  padding-right: 10px;
+}
+
+/* Values */
+.details-form input {
+  padding: 12px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  background: #f7f9fc;
+  font-size: 1rem;
+  color: #2c3e50;
+  width: 100%;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.details-form input:focus {
+  border-color: #3498db;
+  background: #fff;
+  outline: none;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .details-form {
+    grid-template-columns: 1fr;
+  }
+  .details-form label {
+    text-align: left;
+    padding: 0;
+  }
+}
+.register-container .update {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.register-container .upd {
+  font-size: 0.95rem;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.register-container .upd-link {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0077ff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.register-container .upd-link:hover {
+  color: #005ecb;
+  text-decoration: underline;
+}
